@@ -3,6 +3,15 @@
 
 ## Versions and migration
 
+### V 0.2.8
+
+- Features:
+  - enhance docs
+  - fix nested service name bug when dashes are used
+
+- Migration:
+NONE
+
 ### V 0.2.7
 
 - Features:
