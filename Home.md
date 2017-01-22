@@ -3,6 +3,18 @@
 
 ## Versions and migration
 
+### V 0.2.7
+
+- Features:
+  - Add auto-generated documentation feature
+  - enhanced testing templates
+  - enhanced performance
+
+- Migration:
+  - In your index.components.js
+    - change the line: `/* Add New COMPONENTS Above */` to `// Add new components above`
+  - copy the folder `generators/app/_docs` to your root directory as `docs`
+
 ### V 0.2.6
 - Features:
   - enhanced testing templates
