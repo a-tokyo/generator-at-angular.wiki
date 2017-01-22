@@ -14,6 +14,7 @@
   - In your index.components.js
     - change the line: `/* Add New COMPONENTS Above */` to `// Add new components above`
   - copy the folder `generators/app/_docs` to your root directory as `docs`
+  - In your package.json file add the script: `"docs": "open docs/docs.html",`
 
 ### V 0.2.6
 - Features:
