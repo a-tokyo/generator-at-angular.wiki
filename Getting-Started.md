@@ -38,6 +38,8 @@ Running the project:
 
 ##### `npm run tests` - To run tests in `watch` mode.
 
+##### `npm run docs` - To open the auto-generated docs in your default browser.
+
 
 ### Out of the box optional supports:
 
