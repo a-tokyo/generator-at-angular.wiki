@@ -48,6 +48,7 @@ NONE
 - Migration:
   - Update your package dependancies with the following:<br>
   ```
+  "angular-mocks": "^1.6.1",
   "copy-webpack-plugin": "^4.0.1",
   "jasmine": "^2.2.1",
   "jasmine-core": "^2.2.0",
