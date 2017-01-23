@@ -11,7 +11,7 @@
 
 
 ## Migrations for next release
-- In your core.module.js add the following lines:
+- In your core.module.js add the following lines: (p.s: other comment lines in this file are no longer needed)
   ```
   // Add directive imports above
 
