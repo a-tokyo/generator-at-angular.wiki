@@ -3,6 +3,11 @@
 ## Features in next release:
 - Enhance core directive templates to be imported in core.module.js not called
 - Enhance service directive templates to be imported in core.module.js not called
+- Enhance directive testing templates, service is now added to module using module.factory(..)
+- Enhance service testing templates, service is now added to module using module.factory(..)
+- Unified comment markers
+- Docs script now tries to open in chrome then falls back to default browse
+- Docs script add linux xdg-open command
 
 
 ## Migrations for next release
@@ -23,4 +28,4 @@
   ```
 
 ## Features TODO
-- Upgrade webpack
+- Upgrade webpack (2.2.0 still causes problems like the ones higher than the curr version)
