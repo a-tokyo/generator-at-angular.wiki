@@ -9,6 +9,8 @@
 - Docs script now tries to open in chrome then falls back to default browse
 - Docs script add linux `xdg-open` command
 - Add `.editorconfig` file to define and maintain consistent coding styles between different editors and IDEs
+- Activated copy-webpack-plugin in `config/global.js`
+
 
 ## Migrations for next release
 - In your `core.module.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
