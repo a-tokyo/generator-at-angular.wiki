@@ -15,7 +15,7 @@
 
 ## Core Enhancements in next release:
 - Unified Markers
-- Made use of es6 to enhance flow and ensure data integrity
+- Make use of es6 to enhance flow and ensure data integrity
 
 ## Migrations for next release
 - In your `core.module.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
