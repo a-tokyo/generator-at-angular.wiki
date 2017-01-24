@@ -1,7 +1,7 @@
 # State
 
 ## Features in next release:
-- Add support for multiple (more than twice as in prev version) nesting i.e: comp1/comp2/comp3/comp4/directive 
+- Add support for multiple nesting (more than twice) i.e: comp1/comp2/comp3/comp4/directive 
 - Enhance core directive templates to be imported in `core.module.js` not called
 - Enhance service directive templates to be imported in `core.module.js` not called
 - Enhance directive testing templates, service is now added to module using `module.factory(..)`
