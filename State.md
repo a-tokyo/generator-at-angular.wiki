@@ -12,6 +12,7 @@
 - Add `.editorconfig` file to define and maintain consistent coding styles between different editors and IDEs
 - Activated copy-webpack-plugin in `config/global.js`
 - Add a check not to document duplicates (since theyre supposed to be documented)
+- `config/global.js`, `webpack.config.js`, `karma.conf.js` were updated to use const and let instead of var and using strict to support older versions like node 4 and 5.
 
 ## Core Enhancements in next release:
 - Unified Markers
