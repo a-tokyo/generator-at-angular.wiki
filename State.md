@@ -1,17 +1,17 @@
 # State
 
 ## Features in next release:
-- Enhance core directive templates to be imported in core.module.js not called
-- Enhance service directive templates to be imported in core.module.js not called
-- Enhance directive testing templates, service is now added to module using module.factory(..)
-- Enhance service testing templates, service is now added to module using module.factory(..)
+- Enhance core directive templates to be imported in `core.module.js` not called
+- Enhance service directive templates to be imported in `core.module.js` not called
+- Enhance directive testing templates, service is now added to module using `module.factory(..)`
+- Enhance service testing templates, service is now added to module using `module.factory(..)`
 - Unified comment markers
 - Docs script now tries to open in chrome then falls back to default browse
-- Docs script add linux xdg-open command
-
+- Docs script add linux `xdg-open` command
+- Add `.editorconfig` file to define and maintain consistent coding styles between different editors and IDEs
 
 ## Migrations for next release
-- In your core.module.js add the following lines: (p.s: other comment lines in this file are no longer needed)
+- In your `core.module.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
   ```
   // Add directive imports above
 
@@ -22,7 +22,7 @@
   // Add service to module above
   ```
 
-- Update the docs script in package.json to:
+- Update the docs script in `package.json` to:
   ```
   "docs": "open -a \"Google Chrome\" docs/docs.html || open docs/docs.html || xdg-open docs/docs.html",
   ```
