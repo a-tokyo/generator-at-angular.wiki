@@ -11,6 +11,7 @@
 - Docs script add linux `xdg-open` command
 - Add `.editorconfig` file to define and maintain consistent coding styles between different editors and IDEs
 - Activated copy-webpack-plugin in `config/global.js`
+- Add a check not to document duplicates (since theyre supposed to be documented)
 
 
 ## Migrations for next release
