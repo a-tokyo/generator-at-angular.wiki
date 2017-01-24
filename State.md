@@ -33,6 +33,11 @@
   ```
   "docs": "open -a \"Google Chrome\" docs/docs.html || open docs/docs.html || xdg-open docs/docs.html",
   ```
+- In `index.routes.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
+ ```
+ // Add new routes above
+ // Add new states above
+ ```
 
 ## Features TODO
 - Upgrade webpack (2.2.0 still causes problems like the ones higher than the curr version)
