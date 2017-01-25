@@ -4,6 +4,8 @@
 
 
 ## Core Enhancements in next release:
+- integrate travic ci
+- integrate mocha and add tests
 
 
 ## Migrations for next release
