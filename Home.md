@@ -3,6 +3,15 @@
 
 ## Versions and migration
 
+### V 0.3.1
+-Features:
+  - Removed some unused dependancies
+
+### V 0.3.0
+-Features:
+  - Add --default option to create an app with the defaults
+  - Add --dreidev option for DREIDEV to create their applications easily with one line
+
 ### V 0.2.9
 - Features:
   - Add support for multiple nesting (more than twice) i.e: comp1/comp2/comp3/comp4/directive 
