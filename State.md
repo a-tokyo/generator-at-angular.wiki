@@ -1,5 +1,3 @@
-# State
-
 ## Features in next release:
 
 
