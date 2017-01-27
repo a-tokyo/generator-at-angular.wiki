@@ -1,3 +1,8 @@
+### V 0.3.2
+-Features:
+  - add --d alias for --default
+  - enhance --dreidev option
+
 ### V 0.3.1
 -Features:
   - Removed some unused dependancies
