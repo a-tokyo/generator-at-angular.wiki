@@ -1,123 +1,172 @@
-# Generator-at-angular
+# generator-at-angular
+
+[![npm version](https://badge.fury.io/js/generator-at-angular.svg)](https://badge.fury.io/js/generator-at-angular) ![travis build](https://travis-ci.org/A-Tokyo/generator-at-angular.svg?branch=master) [![Coverage Status](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=master)](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=master)
+
+> Yeoman generator for AngularJS + Webpack with ES6 and SASS.[wiki](http://github.com/A-Tokyo/generator-at-angular/wiki)
+
+> * Babel 6 with ES2017 features.
+> * Latest Webpack with Tree Shaking feature enabled.
+> * SASS as CSS preprocessor.
+> * Angular UI router as default router.
+> * Karma and Jasmine for testing.
+> * All necessary webpack loaders already included (Sass, Images, Fonts, ngAnnotate, ngTemplateCache, etc.)
+> * Proxy configured to make cross origin requests with a simple prefix.
+> * Karma + Jasmine Testing
+> * Automatic Application Documentation
+
+### Directory Layout
+
+```shell
+
+├── /config/                                         #Configurations
+│   └── /webpack/                                    #Webpack config files
+│   │   ├── /environments/                           #Webpack env configs
+│   │   │   ├── /development.js                      #Development env config
+│   │   │   └── /production.js                       #Production env config
+│   │   └── global.js                                #Global webpack config
+├── /dist/                                           #The built application directory to be deployed
+├── /docs/                                           #Application Documentation (Auto Generated)
+│   ├── /docs-assets/                                #Application Documentation assets
+│   │   └──/docs.js                                  #Application Documentation in JSON format (Auto Generated and editable)
+│   └── /docs.html                                   #Application Documentation HTML (Auto Generated)
+├── /node_modules/                                   #3rd-party libraries and utilities
+├── /src/                                            #Source folder
+│   ├── /app/                                        #Application code
+│   │   ├── /components/                             #Shared UI components
+│   │   │   └── /component/                          #Shared component. Place component's styles, components, directives, templates here
+│   │   │   │   ├── /components/                     #Nested components. Place nested components here.
+│   │   │   │   ├── /directives/                     #Component related directives.
+│   │   │   │   ├── /services/                       #Component services.
+│   │   │   │   ├── /component.component-spec.js     #Component unit tests JS                 
+│   │   │   │   ├── /component.component.js          #Component definition JS                 
+│   │   │   │   ├── /component.component.html        #Component template          
+│   │   │   │   ├── /component.module.js             #Component module                 
+│   │   │   │   └── /component.component.scss        #Component styles             
+│   │   ├── /core/                                   #Shared angular services/directives
+│   │   │   ├── /directives/                         #Shared directives
+│   │   │   │   └── /directive/                      #Shared directive. Place directive's templates and controller here.
+│   │   │   │   │   ├── /directive.directive-spec.js #Directive unit tests
+│   │   │   │   │   ├── /directive.directive.js      #Directive definition, link and controller
+│   │   │   │   │   ├── /directive.html              #Directive template (optional)
+│   │   │   │   │   └── /directive.scss              #Directive styles (optional)
+│   │   │   ├── /services/                           #Shared services
+│   │   │   │   └── /service/                        #Shared directive. Place directive's templates and controller here.
+│   │   │   │   │   ├── /service.factory-spec.js     #Service unit tests
+│   │   │   │   │   └── /service.factory.js          #Service definition
+│   │   │   └── /core.module.js                      #Import of all core components should be here
+│   │   ├── /pages/                                  #All pages-dependent content should place here
+│   │   │   ├── /page/                               #page
+│   │   │   │   ├── /page.controller-spec.js         #page Controller unit tests
+│   │   │   │   ├── /page.controller.js              #page Controller
+│   │   │   │   ├── /page.html                       #page template
+│   │   │   │   ├── /page.module.js                  #page module
+│   │   │   │   ├── /page.route.js                   #page routes
+│   │   │   │   └── /page.scss                       #page styles
+│   │   │   └── /.../                                #Other pages...
+│   │   ├── /index.bootstrap.js                      #Entry point. Import internal and external modules and bootstrap (RUN) angular application
+│   │   ├── /index.components.js                     #Custom components definition
+│   │   ├── /index.config.js                         #Function that will be triggered in Angular's "config" phase
+│   │   ├── /index.module.js                         #Main application's module
+│   │   ├── /index.routes.js                         #Describe only "otherwise" and async routes here
+│   │   ├── /index.run.js                            #Function that will be triggered in Angular's "run" phase
+│   │   ├── /index.vendor.js                         #Import all vendors and 3rd party plugins here
+│   ├── /assets/                                     #Static content
+│   │   ├── /data/                                   #Data (e.g: JSON files)
+│   │   ├── /fonts/                                  #Fonts
+│   │   ├── /images/                                 #Images
+│   │   ├── /js/                                     #Extra libs folder
+│   │   └── /styles/                                 #Styles folder
+│   │       ├── /css/                                #CSS, place external css files here
+│   │       └── /sass/                               #SASS
+│   │           ├── /fonts.scss                      #Fonts SASS file, define your fonts here.
+│   │           ├── /index.scss                      #Index SASS entry file, bundles all SASS files.
+│   │           └── /main.scss                       #Main SASS file, define your global styling here.
+│   ├── favicon.ico                                  #Application icon to be displayed in bookmarks
+│   └── tpl-index.ejs                                #Template for html-webpack-plugin that will be transpiled into index.html in /dist
+├── .babelrc                                         #Babel config with presets and plugins
+├── .editorconfig                                    #Editor config to help developers define and maintain consistent coding styles.
+├── .eslintrc.json                                   #eslint config with parse options, rules, etc.
+├── .gitignore                                       #List of files to ignore by git
+├── .yo-rc.json                                      #Defines the root of the project, allows your user to run commands in subdirectories.
+├── karma.conf.js                                    #Karma configuration file for testing
+├── package.json                                     #The list of project dependencies and NPM scripts
+├── README.md                                        #README file
+├── test-context.js                                  #Test context, '*-spec.js' files
+└── webpack.config.js                                #Bundling and optimization settings for Webpack
+```
 
 
-## Versions and migration
+Getting Started
+---------------
 
-### V 0.3.1
--Features:
-  - Removed some unused dependancies
+Prerequisites: Node, Yeoman and Webpack.
+  > * To install Node, visit [nodeJS](https://nodejs.org/en/)
 
-### V 0.3.0
--Features:
-  - Add --default option to create an app with the defaults
-  - Add --dreidev option for DREIDEV to create their applications easily with one line
+  > * To install Yeoman and Webpack:
+        `npm install -g yo webpack`
 
-### V 0.2.9
-- Features:
-  - Add support for multiple nesting (more than twice) i.e: comp1/comp2/comp3/comp4/directive 
-  - Enhance core directive templates to be imported in `core.module.js` not called
-  - Enhance service directive templates to be imported in `core.module.js` not called
-  - Enhance directive testing templates, service is now added to module using `module.factory(..)`
-  - Enhance service testing templates, service is now added to module using `module.factory(..)`
-  - Unified comment markers
-  - Docs script now tries to open in chrome then falls back to default browse
-  - Docs script add linux `xdg-open` command
-  - Add `.editorconfig` file to define and maintain consistent coding styles between different editors and IDEs
-  - Activated copy-webpack-plugin in `config/global.js`
-  - Add a check not to document duplicates (since theyre supposed to be documented)
-  - `config/global.js`, `webpack.config.js`, `karma.conf.js` were updated to use const and let instead of var and using strict to support older versions like node 4 and 5.
+Next, install this generator:
 
-- Core Enhancements:
-  - Unified Markers
-  - Make use of es6 to enhance flow and ensure data integrity
-
-- Migration:
-  - In your `core.module.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
-    ```
-    // Add directive imports above
-
-    // Add service imports above
-
-    // Add directive to module above
-
-    // Add service to module above
-    ```
-
-  - Update the docs script in `package.json` to:
-    ```
-    "docs": "open -a \"Google Chrome\" docs/docs.html || open docs/docs.html || xdg-open docs/docs.html",
-    ```
-  - In `index.routes.js` add the following lines: (p.s: other comment lines in this file are no longer needed)
-    ```
-    // Add new routes above
-
-    // Add new states above
-    ```
+    npm i -g generator-at-angular
 
 
-### V 0.2.8
+Creating a project:
 
-- Features:
-  - enhance docs
-  - fix nested service name bug when dashes are used
+    mkdir MyAwesomeApp && cd $_
+    yo at-angular
 
-- Migration:
-NONE
 
-### V 0.2.7
+Running a generator:
 
-- Features:
-  - Add auto-generated documentation feature
-  - enhanced testing templates
-  - enhanced performance
+    yo at-angular                                                # Generates an angular appplication
+    yo at-angular:page my-page                                   # Generates a page (partial)
+    yo at-angular:service my-service                             # Generates a service
+    yo at-angular:service my-component/my-service                # Generates a service in a component
+    yo at-angular:directive my-directive                         # Generates a shared directive
+    yo at-angular:directive my-component/my-directive            # Generates a directive in a component
+    yo at-angular:component my-component                         # Generates a component
+    yo at-angular:component my-component/my-nested-component     # Generates a nested component
+    yo at-angular:component my-component/my-nested-component/... # Generates a multiple nested component
 
-- Migration:
-  - In your index.components.js
-    - change the line: `/* Add New COMPONENTS Above */` to `// Add new components above`
-  - copy the folder `generators/app/_docs` to your root directory as `docs`
-  - In your package.json file add the script: `"docs": "open docs/docs.html",`
+Running the project:
 
-### V 0.2.6
-- Features:
-  - enhanced testing templates
-  - add test script to run tests once (to be used by CI)
-  - add tests script to run tests in `watch` mode
-  - removed 'use strict';
-- Migration:
-  - update your package.json scripts with the following scripts:
-  ```
-  "test": "karma start --log-level debug --single-run",
-  "tests": "karma start --log-level debug"
-  ```
+##### `npm start` or `npm run dev` - To start development server on [localhost:8080](http://localhost:8080).
 
-### V 0.2.5
-- Features:
-  - Added test configurations
-  - Added simple test templates
-  - Add copy webpack plugin to copy static files to the server
-  - Updated packages
+##### `npm run build` - To make production-ready build run  after few moments you will see build id `dist` folder.
 
-- Migration:
-  - Update your package dependancies with the following:<br>
-  ```
-  "angular-mocks": "^1.6.1",
-  "copy-webpack-plugin": "^4.0.1",
-  "jasmine": "^2.2.1",
-  "jasmine-core": "^2.2.0",
-  "karma": "^0.13.2",
-  "karma-jasmine": "^0.3.5",
-  "karma-phantomjs2-launcher": "^0.5.0",
-  "karma-webpack": "^1.6.0"
-  ```
-  - Copy the following files to your already generated app:<br>
-  `src/webpack/global.js`,
-  `karma.config.js`,
-  `test-context.js`
+##### `npm test` - To run all tests once, should be used for the CI.
 
-## Known bugs:
+##### `npm run tests` - To run tests in `watch` mode.
+
+##### `npm run docs` - To open the auto-generated docs in your default browser.
+
+
+### Out of the box optional supports:
+
+  > * **Angular Material:**
+       UI Component framework provides a set of reusable UI components based on Google’s Material Design. https://material.angularjs.org/latest/getting-started
+  > * **Boostrap Sass:**
+       bootstrap-sass is a Sass-powered version of Bootstrap (Once Boostrap 4 is stable it'll be used instead of 3)       
+
+### Extra Features
+  - Automatic Application Documentation
+    - Documentation can be view in docs/docs.html which is a simple angular application to view the docs in a neat way.
+    - The Documentation itself is stored in docs/docs-assets/docs.js in JSON that can be edited and customized.  
+
+### Tips:
+- To keep the SASS/SCSS clean and modular use [BEM Syntax](http://css-tricks.com/bem-101/)
+- To keep the git repository's branch model modular and scalable use [git flow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+- For more information about versions, features and migration check the [wiki](http://github.com/A-Tokyo/generator-at-angular/wiki)
+- For help, questions, feature requests and bug reports, [submit an issue](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+
+
+### Known bugs:
   > * **Problem:** Webpack2 unable to import function with only export default value.
 
   >   **Workaround**: Use ```import * as variable from 'package' ``` instead of ```import variable from 'package' ```
-  > * **Problem:** Webpack2 lastest build of today DEC 5 2016 throws an error while starting the server.
+
+  <hr/>
+
+  > * **Problem:** Webpack2 lastest build of today JAN 24 2017 2.2.0 throws an error and crashes while starting the server.
 
   >   **Workaround**: Fixed Webpack version to: 2.1.0-beta.25 and Webpack-dev-server to "2.1.0-beta.7" until the build is stable.
