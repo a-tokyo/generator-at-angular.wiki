@@ -1,14 +1,23 @@
+### V 0.3.3
+- Core Enhancements:
+  - Optimized generator flow
+
+
+### V 0.3.3
+- Features:
+  - Enhance --dreidev option templates
+
 ### V 0.3.2
--Features:
+- Features:
   - add --d alias for --default
   - enhance --dreidev option
 
 ### V 0.3.1
--Features:
+- Features:
   - Removed some unused dependancies
 
 ### V 0.3.0
--Features:
+- Features:
   - Add --default option to create an app with the defaults
   - Add --dreidev option for DREIDEV to create their applications easily with one line
 
