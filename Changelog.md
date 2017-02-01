@@ -12,7 +12,8 @@
   - Run `npm install --save node-static`
   - In your `docs.js` file extract the docs var and write in a json file called docs.json
   - Copy the new docs files from the repo and overwrite your old ones, and paste the docs.json you just created.
-Voila
+
+###### et Voila
 
 
 ### V 0.3.3
