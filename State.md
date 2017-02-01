@@ -1,3 +1,9 @@
+[![npm version](https://badge.fury.io/js/generator-at-angular.svg)](https://badge.fury.io/js/generator-at-angular) ![travis build](https://travis-ci.org/A-Tokyo/generator-at-angular.svg?branch=master) [![Coverage Status](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=master)](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=master)
+
+Development Branch:
+
+![travis build](https://travis-ci.org/A-Tokyo/generator-at-angular.svg?branch=development) [![Coverage Status](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=development)](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=development)
+
 ## Features in next release:
 
 
