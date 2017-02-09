@@ -1,3 +1,8 @@
+### V 0.4.1
+- Features:
+  - Fix directive html import spelling bug
+  - docs.json is now using 2 space indentation to ease git merging
+
 ### V 0.4.0
 - Features:
   - Add Remove feature that removes any generated item along with its links and docs.
