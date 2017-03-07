@@ -4,7 +4,7 @@
 
 Development Branch:
 
-![travis build](https://travis-ci.org/A-Tokyo/generator-at-angular.svg?branch=development) [![Coverage Status](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=development)](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=development)
+![travis build](https://travis-ci.org/A-Tokyo/generator-at-angular.svg?branch=development) [![Coverage Status](https://coveralls.io/repos/github/A-Tokyo/generator-at-angular/badge.svg?branch=develop)](https://coveralls.io/github/A-Tokyo/generator-at-angular?branch=develop)
 
 > Yeoman generator for AngularJS + Webpack with ES6 and SASS.[wiki](http://github.com/A-Tokyo/generator-at-angular/wiki)
 
