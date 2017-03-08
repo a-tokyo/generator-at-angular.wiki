@@ -14,7 +14,6 @@ Development Branch:
 
 
 ## Features TODO:
-- Add --remove flag in sub-generators to remove a directive
 - Make Docs Dynamic
 
 ## Features for Later:
